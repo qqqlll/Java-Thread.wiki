@@ -2,7 +2,7 @@ Welcome to the Java-Thread wiki!
 # Навигация
 ***
 
-1. Preface
+1. [Preface](https://github.com/qqqlll/Java-Thread/wiki/Preface)
 2. Books
 3. Tutorials
 4. Practice
