@@ -7,5 +7,6 @@ Welcome to the Java-Thread wiki!
 3. [Tutorials](https://github.com/qqqlll/Java-Thread/wiki/Tutorials)
 4. [Practice](https://github.com/qqqlll/Java-Thread/wiki/Practice)
 5. Frameworks
-6. Interview
-6. Trash
+6. [Interview](https://github.com/qqqlll/Java-Thread/wiki/Interview)
+7. Android 
+8. Trash
