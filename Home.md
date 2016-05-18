@@ -3,7 +3,7 @@ Welcome to the Java-Thread wiki!
 ***
 
 1. [Preface](https://github.com/qqqlll/Java-Thread/wiki/Preface)
-2. Books
+2. [Books](https://github.com/qqqlll/Java-Thread/wiki/Books)
 3. Tutorials
 4. Practice
 5. Frameworks
