@@ -9,3 +9,5 @@ https://arhivach.org/thread/169672/ Официальный™ тред Java #29
 https://arhivach.org/thread/172739/ Официальный™ тред Java #30
 
 https://arhivach.org/thread/175891/ Официальный™ тред Java #31
+
+https://arhivach.org/thread/179673/ Официальный™ тред Java #32
