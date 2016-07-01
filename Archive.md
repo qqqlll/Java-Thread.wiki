@@ -17,3 +17,5 @@ https://arhivach.org/thread/181850/ Официальный™ тред Java #33
 https://arhivach.org/thread/183072/ Официальный™ тред Java #34
 
 https://arhivach.org/thread/184115/ Официальный™ тред Java #35
+
+https://arhivach.org/thread/184116/ Официальный™ тред Java #36
