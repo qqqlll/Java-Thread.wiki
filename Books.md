@@ -22,3 +22,7 @@
 * [Tutorial от sun/oracle](https://docs.oracle.com/javase/tutorial/collections/) по Collections API
 
 * Серия статей на хабре с картинками : [ArrayList](https://habrahabr.ru/post/128269/), [LinkedList](https://habrahabr.ru/post/127864/), [HashMap](https://habrahabr.ru/post/128017/), [LinkedHashMap](https://habrahabr.ru/post/129037/)
+
+## New books
+
+* [Список новых книг/видео курсов по джаве](http://scanlibs.com/java)
