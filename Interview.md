@@ -17,3 +17,11 @@ A: Конечно нет хотя некоторым всё же везёт.
 A: Проверь свои знания здесь: 
 * http://www.quizful.net/test
 * http://www.careercup.com/
+
+**Q Глянуть вопросы можно также здесь:**
+
+* [1](https://github.com/qqqlll/Java-Thread/blob/master/115_Java_Interview_Questions_and.pdf)
+
+* [2](https://github.com/qqqlll/Java-Thread/blob/master/Core_Java_Interview_Questions.pdf)
+
+* [3](https://github.com/qqqlll/Java-Thread/blob/master/Java%20J2EE%20Job%20Interview%20Companion%2C%20Second%20Edition.pdf)
