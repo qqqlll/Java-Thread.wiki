@@ -32,7 +32,11 @@ https://coursehunters.net/course/udemy-spring-mvc-with-java-based-config : Sprin
 
 https://coursehunters.net/course/oreilly-spring-data-for-java-developers : Spring Data для Java-разработчиков от oreillymedia (на английском) 15/05/2017
 
-Другие курсы можно найти здесь: https://coursehunters.net
+
+https://stepik.org/course/Java-Базовый-курс-187/ : Java. Базовый курс 
+
+
+Другие курсы можно найти здесь: https://coursehunters.net или здесь https://stepik.org
 
 
 ### Sql
