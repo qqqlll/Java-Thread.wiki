@@ -31,7 +31,7 @@
 * The Clean Coder: A Code of Conduct for Professional Programmers by Robert C. Martin - софтскилз
 
 * An Introduction to Object-Oriented Programming by Timothy Budd - книга по ООП
-* 
+
 ## New books
 
 * [Список новых книг/видео курсов по джаве](http://scanlibs.com/java)
