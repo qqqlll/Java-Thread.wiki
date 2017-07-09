@@ -23,6 +23,15 @@
 
 * Серия статей на хабре с картинками : [ArrayList](https://habrahabr.ru/post/128269/), [LinkedList](https://habrahabr.ru/post/127864/), [HashMap](https://habrahabr.ru/post/128017/), [LinkedHashMap](https://habrahabr.ru/post/129037/)
 
+
+## Other
+
+* Clean Code: A Handbook of Agile Software Craftsmanship by Robert C. Martin - как перестать писать говнокод
+
+* The Clean Coder: A Code of Conduct for Professional Programmers by Robert C. Martin - софтскилз
+
+* An Introduction to Object-Oriented Programming by Timothy Budd - книга по ООП
+* 
 ## New books
 
 * [Список новых книг/видео курсов по джаве](http://scanlibs.com/java)
