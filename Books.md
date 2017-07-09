@@ -3,7 +3,7 @@
 
 * _Head First Java, (2nd Edition) by Kathy Sierra, Bert Bates_ - для совсем нулячих простым языком.
 
-* _Core Java (9th edition) by Cay S. Horstmann, Gary Cornell_ - тоже для нубасов, более полный академический курс.
+* _Core Java (10th edition) by Cay S. Horstmann, Gary Cornell_ - тоже для нубасов, более полный академический курс.
 
 * _Effective Java (2nd Edition) by Joshua Bloch_ - для тех, кто знает джаву, но хочет перестать писать костыли.
 
